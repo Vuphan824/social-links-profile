@@ -1,0 +1,95 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey-700: hsl(0, 0%, 20%);
+    --Grey-800: hsl(0, 0%, 12%);
+    --Grey-900: hsl(0, 0%, 8%);
+}
+
+html {
+    font-family: Inter;
+    font-size: 12px;
+}
+
+body {
+    background-color: var(--Grey-900);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.card {
+    min-width: 320px;
+    background-color: var(--Grey-800);
+    border-radius: 12px;
+}
+
+.card-profile {
+    margin: 28px 24px 20px ;
+}
+
+.card-avt {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    display: flex;
+    margin: 28px auto;
+}
+
+.card-profile .card-name {
+    color: var(--White);
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.card-profile .card-nationality {
+    color: var(--Green);
+    margin-bottom: 24px;
+}
+
+.card-profile .desc {
+    color: var(--White);
+    
+}
+
+.socials-list {
+    list-style: none;
+}
+
+.social-item {
+    background-color: var(--Grey-700);
+    padding: 12px;
+    margin: 12px 22px;
+    border-radius: 8px;
+}
+
+.social-item:last-child {
+    margin-bottom: 20px;
+}
+
+.social-item-link {
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--White);
+}
+
+.social-item-link:focus {
+    color: var(--Green);
+}
+
+.card-name, .card-nationality, .desc, .social-item {
+    text-align: center;
+}
+.attribution { font-size: 11px; text-align: center; color: var(--White); }
+    
+.attribution a { color: hsl(228, 45%, 44%); }

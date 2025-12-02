@@ -50,16 +50,19 @@ body {
     color: var(--White);
     text-align: center;
     margin-bottom: 12px;
+    font-weight: 500;
 }
 
 .card-profile .card-nationality {
     color: var(--Green);
     margin-bottom: 24px;
+    font-weight: 500;
+    font-size: 12px;
 }
 
 .card-profile .desc {
     color: var(--White);
-    
+    font-weight: 400;
 }
 
 .socials-list {

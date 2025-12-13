@@ -39,8 +39,8 @@ body {
 }
 
 .card-avt {
-    width: 76px;
-    height: 76px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     display: flex;
     margin: 28px auto;
